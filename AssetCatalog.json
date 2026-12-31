@@ -1,0 +1,651 @@
+[
+  {
+    "api": 1,
+    "id": "anim.breathe",
+    "category": "animation",
+    "description": "Breath, weight shift and blink",
+    "tags": [
+      "idle",
+      "blink",
+      "subtle"
+    ],
+    "location": "packs/animations/index.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "anim.startle",
+    "category": "animation",
+    "description": "Recoiling shoulders then a wary turn",
+    "tags": [
+      "fear",
+      "flinch",
+      "turn",
+      "suspense"
+    ],
+    "location": "packs/animations/index.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "anim.offer",
+    "category": "animation",
+    "description": "Raise open left palm and settle",
+    "tags": [
+      "hand",
+      "offer",
+      "catch",
+      "gesture"
+    ],
+    "location": "packs/animations/index.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "anim.stride",
+    "category": "animation",
+    "description": "One planted walking cycle with forward travel",
+    "tags": [
+      "walk",
+      "locomotion",
+      "root"
+    ],
+    "location": "packs/animations/index.ts",
+    "parameters": {
+      "distance": "number"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "rig.h1",
+    "category": "rig",
+    "description": "Neutral humanoid H1",
+    "tags": [
+      "humanoid",
+      "canonical"
+    ],
+    "location": "packs/characters/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [
+      "hips",
+      "chest",
+      "head",
+      "eyes",
+      "armL",
+      "foreL",
+      "handL",
+      "armR",
+      "foreR",
+      "handR",
+      "thighL",
+      "shinL",
+      "footL",
+      "thighR",
+      "shinR",
+      "footR"
+    ],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "actor.kai",
+    "category": "character",
+    "description": "Curly haired traveler in a hoodie",
+    "tags": [
+      "human",
+      "person",
+      "hoodie",
+      "expressive"
+    ],
+    "location": "packs/characters/index.tsx",
+    "parameters": {
+      "coat": "color",
+      "skin": "color",
+      "trim": "color",
+      "hair": "color",
+      "studs": "boolean"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [
+      "hips",
+      "chest",
+      "head",
+      "eyes",
+      "armL",
+      "foreL",
+      "handL",
+      "armR",
+      "foreR",
+      "handR",
+      "thighL",
+      "shinL",
+      "footL",
+      "thighR",
+      "shinR",
+      "footR"
+    ],
+    "dependencies": [
+      "rig.h1",
+      "mat.fleece"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "look.lagoon",
+    "category": "variant",
+    "description": "Lagoon blue hoodie and gold ear studs",
+    "tags": [
+      "blue",
+      "day",
+      "alternate"
+    ],
+    "location": "packs/characters/index.tsx",
+    "parameters": {},
+    "requires": [
+      "actor.kai"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "actor.kai"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "mat.fleece",
+    "category": "material",
+    "description": "Matte vermilion fleece",
+    "tags": [
+      "cloth",
+      "hoodie"
+    ],
+    "location": "packs/characters/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "light.night",
+    "category": "light",
+    "description": "Cool key and amber edge",
+    "tags": [
+      "suspense",
+      "moon",
+      "night"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {
+      "shadow": "number"
+    },
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "light.gold",
+    "category": "light",
+    "description": "Warm sunset edge and sky fill",
+    "tags": [
+      "dawn",
+      "daylight",
+      "warm"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {
+      "shadow": "number"
+    },
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "cam.dolly",
+    "category": "camera",
+    "description": "Dolly along supplied keys",
+    "tags": [
+      "dolly",
+      "path",
+      "tracking",
+      "pov",
+      "shoulder"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "cam.arc",
+    "category": "camera",
+    "description": "Gentle rising sweep",
+    "tags": [
+      "reveal",
+      "orbit",
+      "arc"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {
+      "width": "number"
+    },
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "cut",
+    "category": "transition",
+    "description": "Instant cut or matched framing",
+    "tags": [
+      "match",
+      "cut"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "fade",
+    "category": "transition",
+    "description": "Fade through black at boundary",
+    "tags": [
+      "fade",
+      "dip"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "occlude",
+    "category": "transition",
+    "description": "Near-field moving occluder across cut",
+    "tags": [
+      "wipe",
+      "occlusion"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {
+      "color": "color"
+    },
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "carry",
+    "category": "transition",
+    "description": "Inherit previous lens and settle",
+    "tags": [
+      "continuity",
+      "camera"
+    ],
+    "location": "packs/cinematography/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "fx.rain",
+    "category": "effect",
+    "description": "Rain curtain behind loft glass",
+    "tags": [
+      "weather",
+      "rain"
+    ],
+    "location": "packs/effects/index.tsx",
+    "parameters": {
+      "count": "number",
+      "color": "color"
+    },
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "fx.pollen",
+    "category": "effect",
+    "description": "Drifting warm airborne motes",
+    "tags": [
+      "dust",
+      "light",
+      "particles"
+    ],
+    "location": "packs/effects/index.tsx",
+    "parameters": {
+      "count": "number",
+      "color": "color"
+    },
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "env.loft",
+    "category": "environment",
+    "description": "Apartment with city window, warm lamp and door",
+    "tags": [
+      "indoor",
+      "apartment",
+      "room",
+      "night",
+      "suspense",
+      "door",
+      "lamp",
+      "window"
+    ],
+    "location": "packs/environments/index.tsx",
+    "parameters": {
+      "wall": "color",
+      "wood": "color"
+    },
+    "requires": [],
+    "anchors": [
+      "spawn",
+      "window",
+      "door",
+      "center",
+      "sill"
+    ],
+    "dependencies": [
+      "tex.sky"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "env.roof",
+    "category": "environment",
+    "description": "Sunset roof with skyline and balcony plants",
+    "tags": [
+      "outdoor",
+      "rooftop",
+      "city",
+      "dusk"
+    ],
+    "location": "packs/environments/index.tsx",
+    "parameters": {
+      "rail": "color"
+    },
+    "requires": [],
+    "anchors": [
+      "spawn",
+      "center",
+      "rail"
+    ],
+    "dependencies": [
+      "tex.sky"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "tex.sky",
+    "category": "texture",
+    "description": "Linear sky gradient ramp, 1 × 256",
+    "tags": [
+      "sky",
+      "gradient"
+    ],
+    "location": "packs/environments/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "prop.visitor",
+    "category": "prop",
+    "description": "Featureless shadow with waking eyes, origin at face",
+    "tags": [
+      "supernatural",
+      "horror",
+      "silhouette",
+      "shadow"
+    ],
+    "location": "packs/props/index.tsx",
+    "parameters": {},
+    "requires": [],
+    "anchors": [
+      "origin"
+    ],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "prop.monarch",
+    "category": "prop",
+    "description": "Fluttering orange butterfly, origin at body",
+    "tags": [
+      "insect",
+      "wings",
+      "butterfly",
+      "magic"
+    ],
+    "location": "packs/props/index.tsx",
+    "parameters": {
+      "wing": "color"
+    },
+    "requires": [],
+    "anchors": [
+      "origin"
+    ],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "audio.night",
+    "category": "audio",
+    "description": "night dry story voice",
+    "tags": [
+      "night",
+      "narration"
+    ],
+    "location": "public/audio/night.wav",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original synthetic audio generated for this project with Sound",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "audio.dawn",
+    "category": "audio",
+    "description": "dawn dry story voice",
+    "tags": [
+      "dawn",
+      "narration"
+    ],
+    "location": "public/audio/dawn.wav",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original synthetic audio generated for this project with Sound",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "audio.night-fx",
+    "category": "audio",
+    "description": "Four-second night-fx sound design",
+    "tags": [
+      "night",
+      "fx",
+      "sfx"
+    ],
+    "location": "public/audio/night-fx.wav",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original synthetic audio generated for this project with Sound",
+    "validated": true
+  },
+  {
+    "api": 1,
+    "id": "audio.dawn-fx",
+    "category": "audio",
+    "description": "Four-second dawn-fx sound design",
+    "tags": [
+      "dawn",
+      "fx",
+      "sfx"
+    ],
+    "location": "public/audio/dawn-fx.wav",
+    "parameters": {},
+    "requires": [],
+    "anchors": [],
+    "dependencies": [],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original synthetic audio generated for this project with Sound",
+    "validated": true
+  }
+]

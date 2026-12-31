@@ -1,0 +1,57 @@
+{
+  "name": "storytelling-engine",
+  "version": "1.0.0",
+  "description": "Frame-driven short story renderer and 3D pack SDK",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@fontsource/barlow-condensed": "5.2.6",
+    "@react-three/fiber": "9.4.0",
+    "@remotion/bundler": "4.0.553",
+    "@remotion/captions": "4.0.553",
+    "@remotion/cli": "4.0.553",
+    "@remotion/renderer": "4.0.553",
+    "@remotion/three": "4.0.553",
+    "@types/node": "22.18.6",
+    "@types/three": "0.180.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553",
+    "three": "0.180.0",
+    "tsx": "4.20.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.553",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "catalog": "node --import tsx scripts/catalog.ts",
+    "find": "node --import tsx scripts/find.ts",
+    "validate": "node --import tsx scripts/run.ts validate",
+    "still": "node --import tsx scripts/run.ts still",
+    "preview": "node --import tsx scripts/run.ts preview",
+    "render": "node --import tsx scripts/run.ts render",
+    "bench": "node --import tsx scripts/run.ts bench",
+    "studio": "node --import tsx scripts/run.ts studio",
+    "voice": "node --import tsx scripts/voice.ts",
+    "pack": "node --import tsx harness/check.ts",
+    "verify": "npm run check && npm test && npm run catalog -- --check && npm run validate -- night && npm run validate -- dawn",
+    "sample": "node --import tsx harness/sample.ts",
+    "prerender": "npm run check",
+    "prepreview": "npm run check",
+    "prestill": "npm run check"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
