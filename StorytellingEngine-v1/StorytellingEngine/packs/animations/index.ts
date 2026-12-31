@@ -2,6 +2,7 @@ import { define, type Clock, type Pose, type V } from '../../contracts/api';
 import { sample, scalar, zero } from '../../contracts/math';
 import type { Joint } from '../../contracts/rig';
 import type { Path } from '../../contracts/schema';
+import { castAnimations } from './library';
 const location = 'packs/animations/index.ts';
 const compatible = { requires: ['rig.h1'], dependencies: ['rig.h1'], validated: true };
 export function skeletal(keys: Partial<Record<Joint | 'root', Path>>) {
@@ -135,4 +136,5 @@ export const animations = [
     },
     { ...compatible, parameters: { distance: 'number' } },
   ),
+  ...castAnimations,
 ];

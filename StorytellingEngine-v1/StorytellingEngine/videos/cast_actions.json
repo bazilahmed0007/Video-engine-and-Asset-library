@@ -1,0 +1,1242 @@
+{
+ "version": 1,
+ "id": "cast_actions",
+ "scenes": [
+  {
+   "id": "cautious_walk",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_cautious_walk"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_cautious_walk"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_cautious_walk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "look_behind",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_look_behind"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_look_behind"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_look_behind"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "sprint",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_sprint"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_sprint"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      -0.3
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_sprint"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "stop_short",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_stop_short"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_stop_short"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_stop_short"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "crouch_down",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_crouch_down"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_crouch_down"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_crouch_down"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "rise_from_crouch",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_rise_from_crouch"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_rise_from_crouch"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_rise_from_crouch"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "sit_down",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_sit_down"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_sit_down"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_sit_down"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "stand_from_seat",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_stand_from_seat"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_stand_from_seat"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_stand_from_seat"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "pivot_left",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_pivot_left"
+      }
+     ],
+     "rotate": [
+      [
+       0,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.25,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.75,
+       [
+        0,
+        2.3207963267948966,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        2.3207963267948966,
+        0
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_pivot_left"
+      }
+     ],
+     "rotate": [
+      [
+       0,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.25,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.75,
+       [
+        0,
+        2.3207963267948966,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        2.3207963267948966,
+        0
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_pivot_left"
+      }
+     ],
+     "rotate": [
+      [
+       0,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.25,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.75,
+       [
+        0,
+        2.3207963267948966,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        2.3207963267948966,
+        0
+       ]
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "pivot_right",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_pivot_right"
+      }
+     ],
+     "rotate": [
+      [
+       0,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.25,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.75,
+       [
+        0,
+        -0.8207963267948966,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        -0.8207963267948966,
+        0
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_pivot_right"
+      }
+     ],
+     "rotate": [
+      [
+       0,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.25,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.75,
+       [
+        0,
+        -0.8207963267948966,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        -0.8207963267948966,
+        0
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_pivot_right"
+      }
+     ],
+     "rotate": [
+      [
+       0,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.25,
+       [
+        0,
+        0.75,
+        0
+       ]
+      ],
+      [
+       0.75,
+       [
+        0,
+        -0.8207963267948966,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        -0.8207963267948966,
+        0
+       ]
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "lean_to_inspect",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_lean_to_inspect"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_lean_to_inspect"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_lean_to_inspect"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "reach_shelf",
+   "seconds": 2,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "p0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_reach_shelf"
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "asset": "actor.kai",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_reach_shelf"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.72,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.75,
+      0
+     ],
+     "tracks": [
+      {
+       "clip": "anim.cast_reach_shelf"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.35,
+       5.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  }
+ ]
+}

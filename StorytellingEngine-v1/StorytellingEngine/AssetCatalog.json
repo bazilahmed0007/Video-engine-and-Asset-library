@@ -101,6 +101,319 @@
   },
   {
     "api": 1,
+    "id": "anim.cast_cautious_walk",
+    "category": "animation",
+    "description": "Guarded looping walk with planted stance feet",
+    "tags": [
+      "walk",
+      "cautious",
+      "locomotion",
+      "loop",
+      "root"
+    ],
+    "location": "packs/animations/library/cautious_walk.ts",
+    "parameters": {
+      "distance": "number"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_look_behind",
+    "category": "animation",
+    "description": "Head leads a wary look over either shoulder",
+    "tags": [
+      "look",
+      "behind",
+      "turn",
+      "suspense",
+      "gaze"
+    ],
+    "location": "packs/animations/library/look_behind.ts",
+    "parameters": {
+      "side": "string"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_sprint",
+    "category": "animation",
+    "description": "Looping sprint with flight phase and forward travel",
+    "tags": [
+      "run",
+      "sprint",
+      "locomotion",
+      "loop",
+      "root"
+    ],
+    "location": "packs/animations/library/sprint.ts",
+    "parameters": {
+      "distance": "number"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_stop_short",
+    "category": "animation",
+    "description": "Brake from a hurried step into a staggered stance",
+    "tags": [
+      "stop",
+      "brake",
+      "halt",
+      "root"
+    ],
+    "location": "packs/animations/library/stop_short.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_crouch_down",
+    "category": "animation",
+    "description": "Anticipate, drop into a guarded crouch and settle",
+    "tags": [
+      "crouch",
+      "duck",
+      "hide",
+      "down"
+    ],
+    "location": "packs/animations/library/crouch_down.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_rise_from_crouch",
+    "category": "animation",
+    "description": "Lead with the chest and stand from a crouch",
+    "tags": [
+      "crouch",
+      "rise",
+      "stand",
+      "up"
+    ],
+    "location": "packs/animations/library/rise_from_crouch.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_sit_down",
+    "category": "animation",
+    "description": "Reach the hips back and settle onto a seat",
+    "tags": [
+      "sit",
+      "chair",
+      "seat",
+      "down"
+    ],
+    "location": "packs/animations/library/sit_down.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_stand_from_seat",
+    "category": "animation",
+    "description": "Load forward over the feet and stand from a seat",
+    "tags": [
+      "stand",
+      "chair",
+      "seat",
+      "rise"
+    ],
+    "location": "packs/animations/library/stand_from_seat.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_pivot_left",
+    "category": "animation",
+    "description": "Quarter turn left around a planted left foot",
+    "tags": [
+      "turn",
+      "pivot",
+      "left"
+    ],
+    "location": "packs/animations/library/pivot_left.ts",
+    "parameters": {
+      "angle": "number"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_pivot_right",
+    "category": "animation",
+    "description": "Quarter turn right around a planted right foot",
+    "tags": [
+      "turn",
+      "pivot",
+      "right"
+    ],
+    "location": "packs/animations/library/pivot_right.ts",
+    "parameters": {
+      "angle": "number"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_lean_to_inspect",
+    "category": "animation",
+    "description": "Hinge at the hips, hold a close look and recover",
+    "tags": [
+      "lean",
+      "inspect",
+      "peer",
+      "look"
+    ],
+    "location": "packs/animations/library/lean_to_inspect.ts",
+    "parameters": {},
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "anim.cast_reach_shelf",
+    "category": "animation",
+    "description": "Look up and raise one hand to a high shelf, then lower it",
+    "tags": [
+      "reach",
+      "shelf",
+      "high",
+      "arm"
+    ],
+    "location": "packs/animations/library/reach_shelf.ts",
+    "parameters": {
+      "hand": "string"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
     "id": "rig.h1",
     "category": "rig",
     "description": "Neutral humanoid H1",
@@ -226,6 +539,260 @@
     "license": "Project use",
     "source": "Original project asset",
     "validated": true
+  },
+  {
+    "api": 1,
+    "id": "actor.cast_mira",
+    "category": "character",
+    "description": "Mira, commuter with a dark jaw-length bob",
+    "tags": [
+      "human",
+      "woman",
+      "commuter",
+      "coat",
+      "sleepwear",
+      "rain",
+      "expressive"
+    ],
+    "location": "packs/characters/library/mira.tsx",
+    "parameters": {
+      "skin": "color",
+      "hair": "color",
+      "top": "color",
+      "bottom": "color",
+      "shoes": "color",
+      "accent": "color",
+      "outfit": "string",
+      "accessory": "boolean"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [
+      "hips",
+      "chest",
+      "head",
+      "eyes",
+      "armL",
+      "foreL",
+      "handL",
+      "armR",
+      "foreR",
+      "handR",
+      "thighL",
+      "shinL",
+      "footL",
+      "thighR",
+      "shinR",
+      "footR"
+    ],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "actor.cast_leon",
+    "category": "character",
+    "description": "Leon, student with a textured crop",
+    "tags": [
+      "human",
+      "man",
+      "student",
+      "hoodie",
+      "apron",
+      "track",
+      "expressive"
+    ],
+    "location": "packs/characters/library/leon.tsx",
+    "parameters": {
+      "skin": "color",
+      "hair": "color",
+      "top": "color",
+      "bottom": "color",
+      "shoes": "color",
+      "accent": "color",
+      "outfit": "string",
+      "accessory": "boolean"
+    },
+    "requires": [
+      "rig.h1"
+    ],
+    "anchors": [
+      "hips",
+      "chest",
+      "head",
+      "eyes",
+      "armL",
+      "foreL",
+      "handL",
+      "armR",
+      "foreR",
+      "handR",
+      "thighL",
+      "shinL",
+      "footL",
+      "thighR",
+      "shinR",
+      "footR"
+    ],
+    "dependencies": [
+      "rig.h1"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "look.cast_mira_commuter",
+    "category": "variant",
+    "description": "Commuter coat and satchel",
+    "tags": [
+      "blue",
+      "coat",
+      "city",
+      "day"
+    ],
+    "location": "packs/characters/library/mira_commuter.ts",
+    "parameters": {},
+    "requires": [
+      "actor.cast_mira"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "actor.cast_mira"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "look.cast_mira_sleepwear",
+    "category": "variant",
+    "description": "Lilac pyjamas, slippers and sleep mask",
+    "tags": [
+      "night",
+      "home",
+      "pyjamas"
+    ],
+    "location": "packs/characters/library/mira_sleepwear.ts",
+    "parameters": {},
+    "requires": [
+      "actor.cast_mira"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "actor.cast_mira"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "look.cast_mira_rain_shell",
+    "category": "variant",
+    "description": "Ochre rain shell and boots",
+    "tags": [
+      "yellow",
+      "rain",
+      "weather",
+      "boots"
+    ],
+    "location": "packs/characters/library/mira_rain_shell.ts",
+    "parameters": {},
+    "requires": [
+      "actor.cast_mira"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "actor.cast_mira"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "look.cast_leon_student_hoodie",
+    "category": "variant",
+    "description": "Brick student hoodie",
+    "tags": [
+      "student",
+      "red",
+      "campus"
+    ],
+    "location": "packs/characters/library/leon_student_hoodie.ts",
+    "parameters": {},
+    "requires": [
+      "actor.cast_leon"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "actor.cast_leon"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "look.cast_leon_shop_apron",
+    "category": "variant",
+    "description": "Grey shirt with olive shop apron",
+    "tags": [
+      "work",
+      "shop",
+      "retail"
+    ],
+    "location": "packs/characters/library/leon_shop_apron.ts",
+    "parameters": {},
+    "requires": [
+      "actor.cast_leon"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "actor.cast_leon"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
+  },
+  {
+    "api": 1,
+    "id": "look.cast_leon_track_jacket",
+    "category": "variant",
+    "description": "Teal track jacket and headband",
+    "tags": [
+      "sport",
+      "run",
+      "jacket"
+    ],
+    "location": "packs/characters/library/leon_track_jacket.ts",
+    "parameters": {},
+    "requires": [
+      "actor.cast_leon"
+    ],
+    "anchors": [],
+    "dependencies": [
+      "actor.cast_leon"
+    ],
+    "version": "1.0.0",
+    "license": "Project use",
+    "source": "Original project asset",
+    "validated": false
   },
   {
     "api": 1,

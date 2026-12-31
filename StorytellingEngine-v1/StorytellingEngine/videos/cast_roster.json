@@ -1,0 +1,260 @@
+{
+ "version": 1,
+ "id": "cast_roster",
+ "scenes": [
+  {
+   "id": "mira",
+   "seconds": 1,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "b",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.93,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "v0",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.31,
+      0,
+      0
+     ],
+     "variant": "look.cast_mira_commuter"
+    },
+    {
+     "id": "v1",
+     "asset": "actor.cast_mira",
+     "at": [
+      0.31,
+      0,
+      0
+     ],
+     "variant": "look.cast_mira_sleepwear"
+    },
+    {
+     "id": "v2",
+     "asset": "actor.cast_mira",
+     "at": [
+      0.93,
+      0,
+      0
+     ],
+     "variant": "look.cast_mira_rain_shell"
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.15,
+       6.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.93,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "leon",
+   "seconds": 1,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "b",
+     "asset": "actor.cast_leon",
+     "at": [
+      -0.93,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "v0",
+     "asset": "actor.cast_leon",
+     "at": [
+      -0.31,
+      0,
+      0
+     ],
+     "variant": "look.cast_leon_student_hoodie"
+    },
+    {
+     "id": "v1",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.31,
+      0,
+      0
+     ],
+     "variant": "look.cast_leon_shop_apron"
+    },
+    {
+     "id": "v2",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.93,
+      0,
+      0
+     ],
+     "variant": "look.cast_leon_track_jacket"
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.15,
+       6.2
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     0.93,
+     0
+    ],
+    "fov": 38,
+    "bounds": false
+   }
+  },
+  {
+   "id": "faces",
+   "seconds": 1,
+   "env": "env.roof",
+   "light": {
+    "preset": "light.gold"
+   },
+   "actors": [
+    {
+     "id": "m",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.27,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.3,
+      0
+     ]
+    },
+    {
+     "id": "l",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.27,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      -0.3,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.6,
+       2.3
+      ]
+     ]
+    ],
+    "look": [
+     0,
+     1.5,
+     0
+    ],
+    "fov": 25,
+    "bounds": false
+   }
+  },
+  {
+   "id": "pair",
+   "seconds": 1,
+   "env": "env.loft",
+   "light": {
+    "preset": "light.night"
+   },
+   "actors": [
+    {
+     "id": "m",
+     "asset": "actor.cast_mira",
+     "at": [
+      -0.36,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "k",
+     "asset": "actor.kai",
+     "at": [
+      0.2,
+      0,
+      -0.2
+     ]
+    },
+    {
+     "id": "l",
+     "asset": "actor.cast_leon",
+     "at": [
+      0.65,
+      0,
+      0.1
+     ],
+     "rot": [
+      0,
+      -0.6,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "path": [
+     [
+      0,
+      [
+       0,
+       1.25,
+       4.2
+      ]
+     ]
+    ],
+    "look": [
+     0.1,
+     0.95,
+     0
+    ],
+    "fov": 30,
+    "bounds": false
+   }
+  }
+ ]
+}

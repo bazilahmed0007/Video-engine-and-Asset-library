@@ -3,6 +3,7 @@ import { define, type CharacterProps, type V } from '../../contracts/api';
 import { joints, links, type Joint } from '../../contracts/rig';
 import { clamp, zero } from '../../contracts/math';
 import { M } from '../shapes';
+import { castCharacters } from './library';
 const file = 'packs/characters/index.tsx';
 const fleece = { color: '#df4820', roughness: 0.69 };
 const sides = [-1, 1],
@@ -219,4 +220,5 @@ export const characters = [
   define('material', 'mat.fleece', 'Matte vermilion fleece', 'cloth hoodie', file, fleece, {
     validated: true,
   }),
+  ...castCharacters,
 ];
