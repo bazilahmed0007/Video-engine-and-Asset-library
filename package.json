@@ -1,7 +1,7 @@
 {
   "name": "storytelling-engine",
   "version": "1.0.0",
-  "description": "Frame-driven short story renderer and 3D pack SDK",
+  "description": "Independent v1 visual asset development kit",
   "license": "UNLICENSED",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
@@ -34,22 +34,8 @@
   },
   "scripts": {
     "check": "tsc --noEmit",
-    "test": "node --import tsx --test tests/*.test.ts",
-    "catalog": "node --import tsx scripts/catalog.ts",
-    "find": "node --import tsx scripts/find.ts",
-    "validate": "node --import tsx scripts/run.ts validate",
-    "still": "node --import tsx scripts/run.ts still",
-    "preview": "node --import tsx scripts/run.ts preview",
-    "render": "node --import tsx scripts/run.ts render",
-    "bench": "node --import tsx scripts/run.ts bench",
-    "studio": "node --import tsx scripts/run.ts studio",
-    "voice": "node --import tsx scripts/voice.ts",
     "pack": "node --import tsx harness/check.ts",
-    "verify": "npm run check && npm test && npm run catalog -- --check && npm run validate -- night && npm run validate -- dawn",
-    "sample": "node --import tsx harness/sample.ts",
-    "prerender": "npm run check",
-    "prepreview": "npm run check",
-    "prestill": "npm run check"
+    "sample": "node --import tsx harness/sample.ts"
   },
   "allowScripts": {
     "esbuild": false
