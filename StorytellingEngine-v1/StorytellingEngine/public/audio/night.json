@@ -1,0 +1,9 @@
+[
+  { "text": "You", "startMs": 50, "endMs": 240 },
+  { "text": "live", "startMs": 240, "endMs": 510 },
+  { "text": "alone.", "startMs": 510, "endMs": 1350, "emphasis": true },
+  { "text": "So", "startMs": 1730, "endMs": 2000 },
+  { "text": "who’s", "startMs": 2000, "endMs": 2380, "pageBreakAfter": true },
+  { "text": "behind", "startMs": 2380, "endMs": 3130, "emphasis": true },
+  { "text": "you?", "startMs": 3130, "endMs": 3670 }
+]

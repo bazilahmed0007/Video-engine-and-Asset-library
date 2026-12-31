@@ -1,0 +1,9 @@
+[
+  { "text": "You", "startMs": 110, "endMs": 290 },
+  { "text": "let", "startMs": 290, "endMs": 550 },
+  { "text": "it", "startMs": 550, "endMs": 680 },
+  { "text": "go.", "startMs": 680, "endMs": 1450, "emphasis": true },
+  { "text": "It", "startMs": 2040, "endMs": 2220 },
+  { "text": "came", "startMs": 2220, "endMs": 2760 },
+  { "text": "back.", "startMs": 2760, "endMs": 3610, "emphasis": true }
+]

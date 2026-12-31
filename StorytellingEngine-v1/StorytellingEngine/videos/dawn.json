@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "id": "dawn",
+  "narration": "audio.dawn",
+  "words": "audio/dawn.json",
+  "audio": [
+    {
+      "asset": "audio.dawn-fx",
+      "kind": "background",
+      "volume": 0.78,
+      "fade": 0.16
+    }
+  ],
+  "captions": {
+    "accent": "#ffe591",
+    "group": 4,
+    "y": 0.748
+  },
+  "scenes": [
+    {
+      "id": "return",
+      "env": "env.roof",
+      "light": {
+        "preset": "light.gold"
+      },
+      "effects": [
+        {
+          "id": "fx.pollen"
+        }
+      ],
+      "actors": [
+        {
+          "id": "kai",
+          "variant": "look.lagoon",
+          "rot": [0, 0.18, 0],
+          "tracks": [
+            {
+              "clip": "anim.breathe",
+              "speed": 0.79
+            },
+            {
+              "clip": "anim.offer",
+              "from": 0.31,
+              "to": 0.88
+            }
+          ],
+          "expression": [
+            [0, 0],
+            [0.38, 0.2],
+            [0.74, -0.87],
+            [1, -0.94]
+          ],
+          "actions": [
+            {
+              "op": "lookAt",
+              "target": "wing",
+              "ramp": 0
+            },
+            {
+              "op": "attach",
+              "from": 0.86,
+              "target": "wing",
+              "hand": "L"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "wing",
+          "offset": [0, -0.06, 0.116],
+          "asset": "prop.monarch",
+          "move": [
+            [0, [0.14, 1.38, 0.47]],
+            [0.22, [-0.235, 1.84, 0.41]],
+            [0.41, [0.04, 2.11, 0.32]],
+            [0.58, [0.415, 1.79, 0.38]],
+            [0.75, [0.338, 1.47, 0.49]],
+            [0.86, [0.29, 1.354, 0.521]],
+            [1, [0.29, 1.354, 0.521]]
+          ],
+          "rotate": [
+            [0, [0, 0, 0.4]],
+            [0.32, [0, 0.2, -0.7]],
+            [0.66, [0, -0.37, 0.35]],
+            [1, [0, 0, 0.14]]
+          ],
+          "ease": "spline",
+          "value": [
+            [0, 1],
+            [0.74, 1],
+            [0.87, 0.21],
+            [1, 0.22]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "cam.arc",
+        "params": {
+          "width": -0.12
+        },
+        "path": [
+          [0, [0.11, 1.42, 1.73]],
+          [0.4, [0.22, 1.61, 2.56]],
+          [0.72, [0.51, 1.4, 1.82]],
+          [1, [0.34, 1.37, 1.48]]
+        ],
+        "look": [0.09, 1.45, 0.11],
+        "aim": [
+          [0, [0, 0, 0]],
+          [0.38, [0, 0.22, 0]],
+          [0.85, [0.04, -0.027, 0.06]]
+        ],
+        "ease": "spline",
+        "fov": 46
+      }
+    }
+  ]
+}

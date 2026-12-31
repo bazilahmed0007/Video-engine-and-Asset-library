@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "exchange",
+  "scenes": [
+    {
+      "id": "meet",
+      "seconds": 1,
+      "env": "env.roof",
+      "light": {
+        "preset": "light.gold"
+      },
+      "actors": [
+        {
+          "id": "kai",
+          "at": [-0.26, 0, 0],
+          "rot": [0, 1.56, 0],
+          "actions": [
+            {
+              "op": "lookAt",
+              "target": "guest.eyes",
+              "ramp": 0
+            },
+            {
+              "op": "interact",
+              "target": "guest.handL",
+              "hand": "R",
+              "ramp": 0.33
+            }
+          ]
+        },
+        {
+          "id": "guest",
+          "at": [0.26, 0, 0],
+          "rot": [0, -1.56, 0],
+          "variant": "look.lagoon",
+          "expression": -0.6,
+          "tracks": [
+            {
+              "clip": "anim.breathe"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "path": [
+          [0, [0, 1.36, 2.5]],
+          [1, [0, 1.31, 2.2]]
+        ],
+        "look": [0, 1.25, 0],
+        "fov": 53
+      }
+    },
+    {
+      "id": "answer",
+      "seconds": 1,
+      "env": "env.roof",
+      "light": {
+        "preset": "light.gold"
+      },
+      "actors": [
+        {
+          "id": "kai",
+          "at": [-0.26, 0, 0],
+          "rot": [0, 1.56, 0]
+        },
+        {
+          "id": "guest",
+          "at": [0.26, 0, 0],
+          "rot": [0, -1.56, 0],
+          "variant": "look.lagoon",
+          "expression": -0.6,
+          "tracks": [
+            {
+              "clip": "anim.breathe"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "mount": "kai.chest",
+        "path": [
+          [0, [-0.67, 0.445, -0.215]],
+          [1, [-0.63, 0.45, -0.17]]
+        ],
+        "look": "guest.eyes",
+        "fov": 51
+      },
+      "transition": {
+        "id": "fade",
+        "seconds": 0.34
+      }
+    }
+  ]
+}
